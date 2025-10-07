@@ -1,0 +1,28 @@
+name: first_try_app
+description: A new Flutter project.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # File and Image handling
+  file_picker: ^10.3.3
+  image_picker: ^1.1.2
+
+  # (optional but recommended for modern Android permissions)
+  permission_handler: ^12.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0   # ✅ adds linting rules for clean code
+
+flutter:
+  uses-material-design: true
